@@ -49,7 +49,7 @@ jobs:
         id: vars
         run: echo "sha_short=$(git rev-parse --short HEAD)" >> $GITHUB_OUTPUT  
       - name: Build Docker Images
-        run: docker build -t ${{secrets.DOCKERHUB_USERNAME}}/${{env.APP_NAME}}:${{ steps.vars.outputs.sha_short }}
+        run: docker build -t ${{secrets.DOCKERHUB_USERNAME}}/${{env.APP_NAME}}:${{ steps.vars.outputs.sha_short }} .
       - name: Scan Docker Images
         uses: aquasecurity/trivy-action@0.35.0
         with:
