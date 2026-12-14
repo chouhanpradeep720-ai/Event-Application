@@ -30,7 +30,7 @@ jobs:
       - name: Remove Unused Dependancy
         run: npm prune --omit=dev
 
-  Build-and Push:
+  Build-and-Push:
     runs-on: ubuntu-latest
     outputs:
       image_tag: ${{ steps.vars.outputs.sha_short }}
@@ -43,7 +43,7 @@ jobs:
         uses: docker/login-actions@v3
         with:
           username: ${{secrets.DOCKERHUB_USERNAME}}
-          password: ${{secrets.DOCKERHUB_PASSWORD}}
+          password: ${{secrets.DOCKERHUB_TOKEN}}
       - name: Set Short SHA
         id: vars
         run: echo "sha_short=$(git rev-parse --short HEAD)" >> $GITHUB_OUTPUT  
