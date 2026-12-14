@@ -13,7 +13,7 @@ jobs:
 
     steps:
       - name: Code Checkout
-        uses: action/checkout@v4
+        uses: actions/checkout@v4
       - name: Gitleaks secret scan 
         uses: gitleaks/gitleaks-action@v2
         env:
