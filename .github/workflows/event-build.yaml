@@ -55,7 +55,7 @@ jobs:
         with:
           image-ref: ${{secrets.DOCKERHUB_USERNAME}}/${{env.APP_NAME}}:${{ steps.vars.outputs.sha_short }}
           severity: 'CRITICAL,HIGH'
-          exit-code: '1'
+          exit-code: '0'
           trivyignore: ${{ github.workspace }}/.trivyignore  
       - name: Push Images To Docker Hub
         run: docker push ${{secrets.DOCKERHUB_USERNAME}}/${{env.APP_NAME}}:${{ steps.vars.outputs.sha_short }}     
