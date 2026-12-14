@@ -1,0 +1,21 @@
+{
+  "name": "shree-event-karodo",
+  "version": "1.0.0",
+  "description": "Shree Event Karodo — discover and book experiences",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "jest --runInBand",
+    "build": "node --check src/server.js && node --check src/app.js && node --check src/db.js && node --check public/script.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}

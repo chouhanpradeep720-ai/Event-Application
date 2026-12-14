@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101827" />
+  <title>Shree Event — Discover experiences</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">S</span> Shree <span>Event </span></a>
+    <nav><a href="#events">Discover</a><a href="#how">How it works</a></nav>
+    <a class="nav-cta" href="#events">Explore events <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> JAIPUR & BEYOND · EXPERIENCES FOR EVERYONE</div>
+        <h1>Make every moment<br><em>an experience.</em></h1>
+        <p>Discover concerts, workshops, food festivals, culture, technology and more. Find your next favourite event
+          and book your seats in seconds.</p>
+        <a class="primary-btn" href="#events">Explore upcoming events <span>→</span></a>
+        <div class="hero-note"><span class="avatars">● ● ●</span> Good things happen when we get together.</div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image"></div>
+        <div class="floating-card"><span class="float-icon">✦</span>
+          <div><strong>Moments worth sharing</strong><small>Discover. Meet. Belong.</small></div>
+        </div>
+        <div class="image-label"><span>01 / DISCOVER</span><strong>Be there for the moment.</strong></div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong>Curated</strong><span>Experiences you'll love</span></div>
+      <div><strong>Simple</strong><span>Booking in a few clicks</span></div>
+      <div><strong>Local</strong><span>People and places nearby</span></div>
+    </section>
+
+    <section class="events-section" id="events">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow dark-eyebrow">THE GOOD STUFF</div>
+          <h2>Find your next <em>thing.</em></h2>
+          <p>Explore 60+ experiences across Jaipur and beyond.</p>
+        </div>
+        <div class="filters" id="filters">
+          <button class="filter active" data-category="All">All events</button>
+          <button class="filter" data-category="Music">Music</button>
+          <button class="filter" data-category="Design">Design</button>
+          <button class="filter" data-category="Business">Business</button>
+          <button class="filter" data-category="Food">Food</button>
+          <button class="filter" data-category="Culture">Culture</button>
+          <button class="filter" data-category="Technology">Technology</button>
+          <button class="filter" data-category="Wellness">Wellness</button>
+        </div>
+      </div>
+      <div class="event-tools">
+        <label class="search-box"><span>⌕</span><input id="event-search" type="search"
+            placeholder="Search events, places or categories..." aria-label="Search events"></label>
+        <div class="event-count" id="event-count">Loading experiences...</div>
+      </div>
+      <div class="event-grid" id="event-grid">
+        <div class="loading">Finding good things to do…</div>
+      </div>
+    </section>
+
+    <section class="how-section" id="how">
+      <div>
+        <div class="eyebrow">NO FUSS, JUST FUN</div>
+        <h2>Your next plan<br>is <em>three steps away.</em></h2>
+      </div>
+      <div class="steps">
+        <div class="step"><span>01</span>
+          <div><strong>Find your event</strong>
+            <p>Browse experiences that match your interests.</p>
+          </div>
+        </div>
+        <div class="step"><span>02</span>
+          <div><strong>Save your seats</strong>
+            <p>Tell us who you are and how many seats you need.</p>
+          </div>
+        </div>
+        <div class="step"><span>03</span>
+          <div><strong>Show up & enjoy</strong>
+            <p>Your next memorable moment is waiting.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">S</span> Shree <span>Event </span></a><span>Made for
+      moments that matter.</span><span>© 2026 Shree Event </span></footer>
+
+  <div class="modal-backdrop" id="booking-modal" aria-hidden="true">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="close-modal" aria-label="Close">×</button>
+      <div class="eyebrow dark-eyebrow">SAVE YOUR SPOT</div>
+      <h2 id="modal-title">Book your <em>seats.</em></h2>
+      <p class="modal-event" id="modal-event"></p>
+      <form id="booking-form">
+        <input type="hidden" id="event-id">
+        <label>Your name<input id="name" name="name" placeholder="Alex Morgan" required maxlength="100"></label>
+        <label>Email address<input id="email" name="email" type="email" placeholder="alex@example.com" required
+            maxlength="160"></label>
+        <label>Number of seats<select id="seats" name="seats">
+            <option value="1">1 seat</option>
+            <option value="2">2 seats</option>
+            <option value="3">3 seats</option>
+            <option value="4">4 seats</option>
+            <option value="5">5 seats</option>
+          </select></label>
+        <button class="primary-btn submit-btn" type="submit">Confirm booking <span>→</span></button>
+        <p class="form-message" id="form-message" role="status"></p>
+      </form>
+    </section>
+  </div>
+  <script src="/script.js"></script>
+</body>
+
+</html>
