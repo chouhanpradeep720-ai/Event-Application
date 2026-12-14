@@ -9,7 +9,7 @@ async function start() {
     await initializeDatabase();
     app.listen(port, () => console.log(`EventHub running on port ${port}`));
   } catch (error) {
-    console.error("Could not start EventHub:", error.message);
+    console.error("Could not start EventHub:", error);
     process.exit(1);
   }
 }
